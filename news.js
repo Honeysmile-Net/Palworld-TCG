@@ -1,6 +1,6 @@
 // Palworld OCG news — built by tools/news (official site, palworldtcg.gg spoilers, palify sets, web search for X posts and leaks)
 window.PAL_NEWS = {
-"updated": "2026-11-30 19:33",
+"updated": "2026-12-01 01:34",
 "upSets": [
 {
 "code": "BP03",
@@ -25,6 +25,15 @@ window.PAL_NEWS = {
 }
 ],
 "items": [
+{
+"src": "x",
+"date": "2026-11-20",
+"title": "Reprint Update! Booster Pack \"Dawn of Palpagos\" 2nd Edition shipments are hitting the stores in mid-December! Plus, look out for Trial Deck \"Dawn of Palpagos Red・Blue\" & \"Green・Pur",
+"text": "",
+"url": "https://x.com/PalworldOCG_EN/status/2123672699906281928",
+"img": "",
+"isNew": true
+},
 {
 "src": "fb",
 "date": "2026-11-09",
@@ -512,15 +521,6 @@ window.PAL_NEWS = {
 "isNew": false
 },
 {
-"src": "x",
-"date": "2026-07-09",
-"title": "The card lists for Booster Pack \"Dawn of Palpagos\", Trial Deck \"Dawn of Palpagos Red・Blue\", and Trial Deck \"Dawn of Palpagos Green・Purple\" are officially live!",
-"text": "",
-"url": "https://x.com/PalworldOCG_EN/status/2075052321374183769",
-"img": "",
-"isNew": false
-},
-{
 "src": "official",
 "date": "2026-06-12",
 "title": "Booster Pack \"Legends Awaken\", Sleeve & Card Set Vol. 1 Preorders now available!",
@@ -696,6 +696,76 @@ window.PAL_NEWS = {
 ],
 "reveals": [
 {
+"code": "TD04-010",
+"name": "Freeze Wall",
+"url": "https://palworldtcg.gg/card/td04-010-freeze-wall"
+},
+{
+"code": "TD03-017",
+"name": "Vaelet – Spirit of Purification",
+"url": "https://palworldtcg.gg/card/td03-017-vaelet-spirit-of-purification"
+},
+{
+"code": "TD03-012",
+"name": "Tanzee – Max Efficiency",
+"url": "https://palworldtcg.gg/card/td03-012-tanzee-max-efficiency"
+},
+{
+"code": "TD04-011-TSP",
+"name": "Lyleen Noct – Emblem of Moonlight",
+"url": "https://palworldtcg.gg/card/td04-011-tsp-lyleen-noct-emblem-of-moonlight"
+},
+{
+"code": "TD04-011",
+"name": "Lyleen Noct – Emblem of Moonlight",
+"url": "https://palworldtcg.gg/card/td04-011-lyleen-noct-emblem-of-moonlight"
+},
+{
+"code": "TD04-001-TSP",
+"name": "Pengullet – Invincible Payload?",
+"url": "https://palworldtcg.gg/card/td04-001-tsp-pengullet-invincible-payload"
+},
+{
+"code": "TD04-001",
+"name": "Pengullet – Invincible Payload?",
+"url": "https://palworldtcg.gg/card/td04-001-pengullet-invincible-payload"
+},
+{
+"code": "TD04-017",
+"name": "Katress – The Shadow's Salve",
+"url": "https://palworldtcg.gg/card/td04-017-katress-the-shadow-s-salve"
+},
+{
+"code": "TD04-013",
+"name": "Depresso – Heavily Caffeinated",
+"url": "https://palworldtcg.gg/card/td04-013-depresso-heavily-caffeinated"
+},
+{
+"code": "TD03-007",
+"name": "Suzaku – Inferno Manifest",
+"url": "https://palworldtcg.gg/card/td03-007-suzaku-inferno-manifest"
+},
+{
+"code": "TD04-016",
+"name": "Lyleen Noct – Effortless Elegance",
+"url": "https://palworldtcg.gg/card/td04-016-lyleen-noct-effortless-elegance"
+},
+{
+"code": "TD04-004",
+"name": "Pengullet – Hope Handed Down",
+"url": "https://palworldtcg.gg/card/td04-004-pengullet-hope-handed-down"
+},
+{
+"code": "TD03-016",
+"name": "Petallia – Newborn Life",
+"url": "https://palworldtcg.gg/card/td03-016-petallia-newborn-life"
+},
+{
+"code": "TD03-005",
+"name": "Kitsun – First to Strike",
+"url": "https://palworldtcg.gg/card/td03-005-kitsun-first-to-strike"
+},
+{
 "code": "BP02-100-SR",
 "name": "Awakening of Legends",
 "url": "https://palworldtcg.gg/card/bp02-100-sr-awakening-of-legends"
@@ -824,79 +894,9 @@ window.PAL_NEWS = {
 "code": "BP02-046-SP",
 "name": "Victor's Gambit",
 "url": "https://palworldtcg.gg/card/bp02-046-sp-victor-s-gambit"
-},
-{
-"code": "BP02-046-OSR",
-"name": "Victor's Gambit",
-"url": "https://palworldtcg.gg/card/bp02-046-osr-victor-s-gambit"
-},
-{
-"code": "BP02-043-SR",
-"name": "Stun Baton",
-"url": "https://palworldtcg.gg/card/bp02-043-sr-stun-baton"
-},
-{
-"code": "BP02-039-SR",
-"name": "Antique Cabinet",
-"url": "https://palworldtcg.gg/card/bp02-039-sr-antique-cabinet"
-},
-{
-"code": "BP02-034-SR",
-"name": "Swee – Hibernating Together",
-"url": "https://palworldtcg.gg/card/bp02-034-sr-swee-hibernating-together"
-},
-{
-"code": "BP02-033-SR",
-"name": "Pengullet – Locked and Loaded",
-"url": "https://palworldtcg.gg/card/bp02-033-sr-pengullet-locked-and-loaded"
-},
-{
-"code": "BP02-028-SR",
-"name": "Sibelyx – Silken Spinner",
-"url": "https://palworldtcg.gg/card/bp02-028-sr-sibelyx-silken-spinner"
-},
-{
-"code": "BP02-027-OSR",
-"name": "Sweepa – Record Breaker",
-"url": "https://palworldtcg.gg/card/bp02-027-osr-sweepa-record-breaker"
-},
-{
-"code": "BP02-026-OSR",
-"name": "Foxcicle – Aurora Hymn",
-"url": "https://palworldtcg.gg/card/bp02-026-osr-foxcicle-aurora-hymn"
-},
-{
-"code": "BP02-025-OSR",
-"name": "Frostallion – Everlasting Rime",
-"url": "https://palworldtcg.gg/card/bp02-025-osr-frostallion-everlasting-rime"
-},
-{
-"code": "BP02-024",
-"name": "Flame Funnel",
-"url": "https://palworldtcg.gg/card/bp02-024-flame-funnel"
-},
-{
-"code": "BP02-023-SR",
-"name": "Marcus' Turf",
-"url": "https://palworldtcg.gg/card/bp02-023-sr-marcus-turf"
-},
-{
-"code": "BP02-022-SP",
-"name": "Axel's Gambit",
-"url": "https://palworldtcg.gg/card/bp02-022-sp-axel-s-gambit"
-},
-{
-"code": "BP02-022-OSR",
-"name": "Axel's Gambit",
-"url": "https://palworldtcg.gg/card/bp02-022-osr-axel-s-gambit"
-},
-{
-"code": "BP02-018-SR",
-"name": "Rocket Launcher",
-"url": "https://palworldtcg.gg/card/bp02-018-sr-rocket-launcher"
 }
 ],
-"revealHead": "Every revealed card, newest first: 485 cards so far. Latest reveal October 26, 2026.",
+"revealHead": "Every revealed card, newest first: 499 cards so far. Latest reveal November 30, 2026.",
 "sets": [
 {
 "code": "BP01",
