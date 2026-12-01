@@ -1,6 +1,6 @@
 // Palworld OCG news — built by tools/news (official site, palworldtcg.gg spoilers, palify sets, web search for X posts and leaks)
 window.PAL_NEWS = {
-"updated": "2026-12-01 01:34",
+"updated": "2026-12-01 07:33",
 "upSets": [
 {
 "code": "BP03",
@@ -13,14 +13,14 @@ window.PAL_NEWS = {
 "code": "TD03",
 "name": "ETERNAL ASCENT RED・GREEN",
 "release": "December 18, 2026",
-"revealed": 0,
+"revealed": 5,
 "url": "https://palworldtcg.gg/set/td03"
 },
 {
 "code": "TD04",
 "name": "ETERNAL ASCENT BLUE・PURPLE",
 "release": "December 18, 2026",
-"revealed": 0,
+"revealed": 7,
 "url": "https://palworldtcg.gg/set/td04"
 }
 ],
