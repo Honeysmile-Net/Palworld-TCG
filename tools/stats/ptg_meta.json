@@ -3,7 +3,7 @@
  "games": "",
  "rows": [
   {
-   "text": "1 Faleris · Stun Baton Red / Blue 58.4%raw 55.3% 55.4% ▼▼ 1.6 30.4% ▲▲ 3.8 42,567 1ST +7 $17",
+   "text": "1 Faleris · Stun Baton Red / Blue 58.4%raw 55.3% 55.4% ▼▼ 1.6 30.4% ▲▲ 3.8 42,567 1ST +7 $18",
    "slug": "blue-red-faleris-stun-baton",
    "list": [
     [
@@ -554,7 +554,7 @@
    "overviewText": ""
   },
   {
-   "text": "2 Improved Furnace · Mossanda Lux's Grenade Launcher Red / Purple 55.3%raw 54.5% 53.2% → 0.0 13.4% ▼ 0.3 18,761 2ND +1 $35",
+   "text": "2 Improved Furnace · Mossanda Lux's Grenade Launcher Red / Purple 55.3%raw 54.5% 53.2% → 0.0 13.4% ▼ 0.3 18,761 2ND +1 $57",
    "slug": "purple-red-improved-furnace-mossanda-luxs-grenade-launcher",
    "list": [
     [
@@ -1097,7 +1097,7 @@
    "overviewText": ""
   },
   {
-   "text": "3 Mammorest · Shroomer Noct Green / Purple 38.0%raw 40.6% 35.6% ▼▼ 1.8 9.5% ▼▼ 1.9 13,321 2ND +0 $47",
+   "text": "3 Mammorest · Shroomer Noct Green / Purple 38.0%raw 40.6% 35.6% ▼▼ 1.8 9.5% ▼▼ 1.9 13,321 2ND +0 $70",
    "slug": "green-purple-mau-shroomer-noct",
    "list": [
     [
@@ -1678,7 +1678,7 @@
    "overviewText": ""
   },
   {
-   "text": "4 Chillet · Relaxaurus Blue / Purple 54.2%raw 53.5% 52.2% ▼ 0.4 7.1% ▲▲ 7.1 9,985 1ST +0 $98",
+   "text": "4 Chillet · Relaxaurus Blue / Purple 54.2%raw 53.5% 52.2% ▼ 0.4 7.1% ▲▲ 7.1 9,985 1ST +0 $120",
    "slug": "blue-purple-chillet-relaxaurus",
    "list": [
     [
@@ -2143,7 +2143,7 @@
    "overviewText": ""
   },
   {
-   "text": "5 Chillet · Relaxaurus Blue / Green 56.8%raw 56.1% 55.0% ▼ 1.4 5.1% ▼ 0.4 7,162 1ST +2 $94",
+   "text": "5 Chillet · Relaxaurus Blue / Green 56.8%raw 56.1% 55.0% ▼ 1.4 5.1% ▼ 0.4 7,162 1ST +2 $96",
    "slug": "blue-green-pengullet-rocket-launcher-chillet",
    "list": [
     [
@@ -2492,7 +2492,7 @@
    "overviewText": ""
   },
   {
-   "text": "6 Chillet · Relaxaurus Red / Blue 51.5%raw 51.4% 49.7% ▼▼ 4.0 4.9% ▲ 0.7 6,809 2ND +4 $63",
+   "text": "6 Chillet · Relaxaurus Red / Blue 51.5%raw 51.4% 49.7% ▼▼ 4.0 4.9% ▲ 0.7 6,809 2ND +4 $67",
    "slug": "blue-red-chillet-relaxaurus-jormuntide-ignis",
    "list": [
     [
@@ -3311,7 +3311,7 @@
    "overviewText": ""
   },
   {
-   "text": "8 Broncherry Aqua · Antique Mirror Blue / Purple 37.1%raw 38.2% 36.6% · 4.3% ▼▼ 2.4 5,956 1ST +4 $9",
+   "text": "8 Broncherry Aqua · Antique Mirror Blue / Purple 37.1%raw 38.2% 36.6% · 4.3% ▼▼ 2.4 5,956 1ST +4 $8",
    "slug": "blue-purple-broncherry-aqua-antique-mirror",
    "list": [
     [
@@ -3708,7 +3708,7 @@
    "overviewText": ""
   },
   {
-   "text": "9 Reindrix · Cryolinx Blue / Green 52.7%raw 53.5% 52.4% · 3.0% ▼ 1.1 4,151 1ST +4 $86",
+   "text": "9 Reindrix · Cryolinx Blue / Green 52.7%raw 53.5% 52.4% · 3.0% ▼ 1.1 4,151 1ST +4 $89",
    "slug": "blue-green-lamball-cattiva",
    "list": [
     [
@@ -4103,7 +4103,7 @@
    "overviewText": ""
   },
   {
-   "text": "10 Frostallion · Foxcicle Blue / Purple 39.2%raw 41.3% 37.7% · 2.7% → 0.3 3,792 1ST +4 $66",
+   "text": "10 Frostallion · Foxcicle Blue / Purple 39.2%raw 41.3% 37.7% · 2.7% → 0.3 3,792 1ST +4 $80",
    "slug": "blue-purple-frostallion-foxcicle",
    "list": [
     [
@@ -4610,7 +4610,7 @@
    "overviewText": ""
   },
   {
-   "text": "11 Daedream's Necklace · Daedream Purple / Blue 38.0%raw 40.4% 37.5% · 1.6% → 0.1 2,288 2ND +3 $27",
+   "text": "11 Daedream's Necklace · Daedream Purple / Blue 38.0%raw 40.4% 37.5% · 1.6% → 0.1 2,288 2ND +3 $43",
    "slug": "blue-purple-daedreams-necklace-daedream",
    "list": [
     [
@@ -6180,7 +6180,7 @@
    "overviewText": ""
   },
   {
-   "text": "15 Pump-Action Shotgun · Menasting Red / Purple 44.3%raw 47.7% 44.0% · 1.0% · 1,331 2ND +6 $43",
+   "text": "15 Pump-Action Shotgun · Menasting Red / Purple 44.3%raw 47.7% 44.0% · 1.0% · 1,331 2ND +6 $58",
    "slug": "purple-red-pump-action-shotgun-menasting",
    "list": [
     [
@@ -6485,7 +6485,7 @@
    "overviewText": ""
   },
   {
-   "text": "16 Reptyro · Single-Shot Rifle Blue / Red 39.7%raw 43.8% 38.3% · 0.8% ▼ 0.4 1,128 2ND +0 $74",
+   "text": "16 Reptyro · Single-Shot Rifle Blue / Red 39.7%raw 43.8% 38.3% · 0.8% ▼ 0.4 1,128 2ND +0 $73",
    "slug": "blue-red-chillet-relaxaurus",
    "list": [
     [
@@ -7519,7 +7519,7 @@
    "overviewText": ""
   },
   {
-   "text": "19 Digtoise · Flopie Green / Purple 33.5%raw 36.5% 33.4% · 0.6% ▼ 0.3 883 1ST +0 $24",
+   "text": "19 Digtoise · Flopie Green / Purple 33.5%raw 36.5% 33.4% · 0.6% ▼ 0.3 883 1ST +0 $26",
    "slug": "green-purple-dumud-digtoise",
    "list": [
     [
@@ -7944,7 +7944,7 @@
    "overviewText": ""
   },
   {
-   "text": "20 Daedream's Necklace · Lamp Purple / Green 30.2%raw 35.3% 30.0% · 0.6% → 0.1 861 2ND +4 $43",
+   "text": "20 Daedream's Necklace · Lamp Purple / Green 30.2%raw 35.3% 30.0% · 0.6% → 0.1 861 2ND +4 $66",
    "slug": "green-purple-daedream",
    "list": [
     [
@@ -8340,7 +8340,7 @@
    "overviewText": ""
   },
   {
-   "text": "21 Leezpunk · Shadowbeak Purple / Blue 31.1%raw 33.0% 31.1% · 0.6% · 799 1ST +6 $69",
+   "text": "21 Leezpunk · Shadowbeak Purple / Blue 31.1%raw 33.0% 31.1% · 0.6% · 799 1ST +6 $84",
    "slug": "blue-purple-leezpunk-shadowbeak",
    "list": [
     [
@@ -8661,7 +8661,7 @@
    "overviewText": ""
   },
   {
-   "text": "22 Jolthog · Lily's Strategy Red / Green 39.7%raw 43.2% 39.3% · 0.6% · 796 1ST +9 $28",
+   "text": "22 Jolthog · Lily's Strategy Red / Green 39.7%raw 43.2% 39.3% · 0.6% · 796 1ST +9 $30",
    "slug": "green-red-jolthog-lilys-strategy",
    "list": [
     [
@@ -8983,7 +8983,7 @@
    "overviewText": ""
   },
   {
-   "text": "23 Broncherry Aqua · Reptyro Cryst Blue / Green 35.6%raw 37.9% 34.6% · 0.6% · 770 1ST +1 $9",
+   "text": "23 Broncherry Aqua · Reptyro Cryst Blue / Green 35.6%raw 37.9% 34.6% · 0.6% · 770 1ST +1 $11",
    "slug": "blue-green-broncherry-aqua-reptyro-cryst",
    "list": [
     [
@@ -9289,7 +9289,7 @@
    "overviewText": ""
   },
   {
-   "text": "24 Digtoise · Pal Sphere Blue / Green 36.5%raw 41.8% 36.5% · 0.5% → 0.1 742 1ST +3 $53",
+   "text": "24 Digtoise · Pal Sphere Blue / Green 36.5%raw 41.8% 36.5% · 0.5% → 0.1 742 1ST +3 $50",
    "slug": "blue-green-pengullet-rocket-launcher-pengullet",
    "list": [
     [
@@ -9572,7 +9572,7 @@
    "overviewText": ""
   },
   {
-   "text": "25 Depresso · Selyne Purple 34.3%raw 36.8% 34.3% · 0.5% · 714 2ND +6 $12",
+   "text": "25 Depresso · Selyne Purple 34.3%raw 36.8% 34.3% · 0.5% · 714 2ND +6 $11",
    "slug": "purple-depresso-selyne",
    "list": [
     [
@@ -9793,7 +9793,7 @@
    "overviewText": ""
   },
   {
-   "text": "26 Blue Blue 44.2%raw 45.0% 44.2% · 0.5% → 0.2 713 1ST +8 $36",
+   "text": "26 Blue Blue 44.2%raw 45.0% 44.2% · 0.5% → 0.2 713 1ST +8 $29",
    "slug": "blue-water-fountain-sweepa",
    "list": [
     [
@@ -10028,7 +10028,7 @@
    "overviewText": ""
   },
   {
-   "text": "27 Flambelle · Mounted Machine Gun Red / Blue 36.7%raw 42.3% 36.7% · 0.5% · 709 1ST +5 $12",
+   "text": "27 Flambelle · Mounted Machine Gun Red / Blue 36.7%raw 42.3% 36.7% · 0.5% · 709 1ST +5 $11",
    "slug": "blue-red-mounted-machine-gun-flambelle",
    "list": [
     [
@@ -10365,7 +10365,7 @@
    "overviewText": ""
   },
   {
-   "text": "28 Foxparks · Pyrin Noct Purple / Red 30.7%raw 37.7% 30.7% · 0.5% → 0.1 663 1ST +1 $46",
+   "text": "28 Foxparks · Pyrin Noct Purple / Red 30.7%raw 37.7% 30.7% · 0.5% → 0.1 663 1ST +1 $67",
    "slug": "purple-red-foxparks-kitsun",
    "list": [
     [
@@ -10651,7 +10651,7 @@
    "overviewText": ""
   },
   {
-   "text": "29 Flambelle · Primitive Furnace Red / Green 42.4%raw 45.4% 42.4% · 0.3% · 377 1ST +11 $23",
+   "text": "29 Flambelle · Primitive Furnace Red / Green 42.4%raw 45.4% 42.4% · 0.3% · 377 1ST +11 $26",
    "slug": "green-red-foxparks-primitive-furnace",
    "list": [
     [
@@ -10904,7 +10904,7 @@
    "overviewText": ""
   },
   {
-   "text": "30 Digtoise · Mammorest Green / Red 30.6%raw 38.8% 30.6% · 0.2% · 309 2ND +9 $21",
+   "text": "30 Digtoise · Mammorest Green / Red 30.6%raw 38.8% 30.6% · 0.2% · 309 2ND +9 $25",
    "slug": "green-red-digtoise-mammorest",
    "list": [
     [
@@ -11100,7 +11100,7 @@
    "overviewText": ""
   },
   {
-   "text": "31 Lamball · Stone Pit Red / Purple 34.7%raw 38.8% 34.7% · 0.2% · 299 1ST +1 $14",
+   "text": "31 Lamball · Stone Pit Red / Purple 34.7%raw 38.8% 34.7% · 0.2% · 299 1ST +1 $13",
    "slug": "purple-red-lamball-stone-pit",
    "list": [
     [
@@ -11545,7 +11545,7 @@
    "overviewText": ""
   },
   {
-   "text": "33 Digtoise · Flopie Green / Red 31.1%raw 39.2% 31.1% · 0.1% · 204 1ST +7 $24",
+   "text": "33 Digtoise · Flopie Green / Red 31.1%raw 39.2% 31.1% · 0.1% · 204 1ST +7 $27",
    "slug": "green-red-flopie-berry-plantation",
    "list": [
     [
@@ -12303,7 +12303,7 @@
    "overviewText": ""
   },
   {
-   "text": "37 Petallia · Kitsun Red / Green 26.8% — · 0.1% · 97 $16",
+   "text": "37 Petallia · Kitsun Red / Green 26.8% — · 0.1% · 97 $17",
    "slug": "green-red-petallia-kitsun",
    "list": [
     [
@@ -12410,7 +12410,7 @@
    "overviewText": ""
   },
   {
-   "text": "38 Beegarde · Elizabee Green 34.9% — · 0.1% · 86 $21",
+   "text": "38 Beegarde · Elizabee Green 34.9% — · 0.1% · 86 $25",
    "slug": "green-beegarde-elizabee",
    "list": [
     [
@@ -12468,7 +12468,7 @@
    "overviewText": ""
   },
   {
-   "text": "39 Digtoise · Flopie Green 47.9% — · 0.1% · 71 $13",
+   "text": "39 Digtoise · Flopie Green 47.9% — · 0.1% · 71 $15",
    "slug": "green-digtoise-flopie",
    "list": [
     [
@@ -12546,7 +12546,7 @@
    "overviewText": ""
   },
   {
-   "text": "40 Arsox · Stone Pit Red 34.5% — · 0.0% · 55 $19",
+   "text": "40 Arsox · Stone Pit Red 34.5% — · 0.0% · 55 $17",
    "slug": "red",
    "list": [
     [
