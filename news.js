@@ -1,6 +1,6 @@
 // Palworld OCG news — built by tools/news (official site, palworldtcg.gg spoilers, palify sets, web search for X posts and leaks)
 window.PAL_NEWS = {
-"updated": "2026-12-04 01:34",
+"updated": "2026-12-04 07:33",
 "upSets": [
 {
 "code": "BP03",
@@ -36,12 +36,21 @@ window.PAL_NEWS = {
 },
 {
 "src": "x",
+"date": "2026-12-03",
+"title": "The stage for the ultimate battle has been set! Mark your calendars for the Masters World Finals, happening in Tokyo, Japan! 📅 April 29, 2027",
+"text": "",
+"url": "https://x.com/PalworldOCG_EN/status/2128202547068301608",
+"img": "",
+"isNew": true
+},
+{
+"src": "x",
 "date": "2026-11-20",
 "title": "Reprint Update! Booster Pack \"Dawn of Palpagos\" 2nd Edition shipments are hitting the stores in mid-December! Plus, look out for Trial Deck \"Dawn of Palpagos Red・Blue\" & \"Green・Pur",
 "text": "",
 "url": "https://x.com/PalworldOCG_EN/status/2123672699906281928",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "fb",
@@ -490,15 +499,6 @@ window.PAL_NEWS = {
 "title": "✨Featured Card✨ Today's featured card is \"Zoe's Strategy\"! Booster Pack \"Dawn of Palpagos\" goes on sale July 30!",
 "text": "",
 "url": "https://x.com/PalworldOCG_EN/status/2076834062799454640",
-"img": "",
-"isNew": false
-},
-{
-"src": "x",
-"date": "2026-07-11",
-"title": "✨Featured Card✨ Today's featured card is \"Helzephyr",
-"text": "",
-"url": "https://x.com/PalworldOCG_EN/status/2075746902671344009",
 "img": "",
 "isNew": false
 },
