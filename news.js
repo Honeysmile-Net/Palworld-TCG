@@ -1,6 +1,6 @@
 // Palworld OCG news — built by tools/news (official site, palworldtcg.gg spoilers, palify sets, web search for X posts and leaks)
 window.PAL_NEWS = {
-"updated": "2026-12-07 19:33",
+"updated": "2026-12-08 01:34",
 "upSets": [
 {
 "code": "BP03",
@@ -20,7 +20,7 @@ window.PAL_NEWS = {
 "code": "TD04",
 "name": "ETERNAL ASCENT BLUE・PURPLE",
 "release": "December 18, 2026",
-"revealed": 21,
+"revealed": 23,
 "url": "https://palworldtcg.gg/set/td04"
 }
 ],
@@ -32,7 +32,7 @@ window.PAL_NEWS = {
 "text": "",
 "url": "https://x.com/PalworldOCG_EN/status/2128670636486651980",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "official",
@@ -1263,6 +1263,16 @@ window.PAL_NEWS = {
 ],
 "reveals": [
 {
+"code": "TD04-018",
+"name": "Large Ceiling Lamp",
+"url": "https://palworldtcg.gg/card/td04-018-large-ceiling-lamp"
+},
+{
+"code": "TD04-006",
+"name": "Vanwyrm Cryst – Tailwind of Triumph",
+"url": "https://palworldtcg.gg/card/td04-006-vanwyrm-cryst-tailwind-of-triumph"
+},
+{
 "code": "BP03-071-SSP",
 "name": "Necromus – Sworn to the Shadow",
 "url": "https://palworldtcg.gg/card/bp03-071-ssp-necromus-sworn-to-the-shadow"
@@ -1451,19 +1461,9 @@ window.PAL_NEWS = {
 "code": "TD03-017",
 "name": "Vaelet – Spirit of Purification",
 "url": "https://palworldtcg.gg/card/td03-017-vaelet-spirit-of-purification"
-},
-{
-"code": "TD03-012",
-"name": "Tanzee – Max Efficiency",
-"url": "https://palworldtcg.gg/card/td03-012-tanzee-max-efficiency"
-},
-{
-"code": "TD04-011-TSP",
-"name": "Lyleen Noct – Emblem of Moonlight",
-"url": "https://palworldtcg.gg/card/td04-011-tsp-lyleen-noct-emblem-of-moonlight"
 }
 ],
-"revealHead": "Every revealed card, newest first: 535 cards so far. Latest reveal December 6, 2026.",
+"revealHead": "Every revealed card, newest first: 537 cards so far. Latest reveal December 7, 2026.",
 "sets": [
 {
 "code": "BP01",
