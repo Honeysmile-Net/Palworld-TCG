@@ -1,6 +1,6 @@
 // Palworld OCG news — built by tools/news (official site, palworldtcg.gg spoilers, palify sets, web search for X posts and leaks)
 window.PAL_NEWS = {
-"updated": "2026-12-08 01:34",
+"updated": "2026-12-08 07:33",
 "upSets": [
 {
 "code": "BP03",
@@ -467,6 +467,15 @@ window.PAL_NEWS = {
 "isNew": false
 },
 {
+"src": "x",
+"date": "2026-07-31",
+"title": "Put your Pals to work on the tabletop. 🔫 Palworld Official Card Game Booster Pack 01 is OUT NOW! Open packs. Collect Pals. Dominate matches.",
+"text": "",
+"url": "https://x.com/PalworldOCG_EN/status/2083090531069104566",
+"img": "",
+"isNew": true
+},
+{
 "src": "official",
 "date": "2026-07-30",
 "title": "Bushiroad Card Game Festival Singapore 2026",
@@ -490,15 +499,6 @@ window.PAL_NEWS = {
 "title": "Ready to master the game? In line with our official launch, the full Comprehensive Rules and Q&A page for the Palworld OFFICIAL CARD GAME are now live!",
 "text": "",
 "url": "https://x.com/PalworldOCG_EN/status/2082783268680954287",
-"img": "",
-"isNew": false
-},
-{
-"src": "x",
-"date": "2026-07-27",
-"title": "Katress and Shadowbeak are ready to unleash their powers! 🔮 3 more days until the official launch, debuting with \"Dawn of Palpagos\" products!",
-"text": "",
-"url": "https://x.com/PalworldOCG_EN/status/2081635702765498681",
 "img": "",
 "isNew": false
 },
