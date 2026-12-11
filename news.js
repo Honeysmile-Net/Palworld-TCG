@@ -1,6 +1,6 @@
 // Palworld OCG news — built by tools/news (official site, palworldtcg.gg spoilers, palify sets, web search for X posts and leaks)
 window.PAL_NEWS = {
-"updated": "2026-12-11 07:33",
+"updated": "2026-12-11 13:33",
 "upSets": [
 {
 "code": "BP03",
@@ -473,7 +473,7 @@ window.PAL_NEWS = {
 "text": "",
 "url": "https://x.com/PalworldOCG_EN/status/2083090531069104566",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "official",
