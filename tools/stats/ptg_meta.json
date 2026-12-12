@@ -3,7 +3,7 @@
  "games": "",
  "rows": [
   {
-   "text": "1 Foxparks' Harness · Foxparks Red / Blue 58.4%raw 55.3% 55.4% → 0.1 30.4% ▲ 0.6 42,567 1ST +4 $17",
+   "text": "1 Foxparks' Harness · Foxparks Red / Blue 58.4%raw 55.3% 55.4% → 0.0 30.4% ▲ 1.0 42,567 1ST +4 $17",
    "slug": "blue-red-faleris-stun-baton",
    "list": [
     [
@@ -554,7 +554,7 @@
    "overviewText": ""
   },
   {
-   "text": "2 Tombat · Bushi Noct Red / Purple 55.3%raw 54.5% 53.2% · 13.4% ▼ 0.5 18,761 2ND +3 $35",
+   "text": "2 Tombat · Bushi Noct Red / Purple 55.3%raw 54.5% 53.2% · 13.4% → 0.2 18,761 2ND +3 $43",
    "slug": "purple-red-improved-furnace-mossanda-luxs-grenade-launcher",
    "list": [
     [
@@ -1101,7 +1101,7 @@
    "overviewText": ""
   },
   {
-   "text": "3 Breeding Farm · Mammorest Green / Purple 38.0%raw 40.6% 35.6% → 0.2 9.5% ▼ 0.3 13,321 2ND +1 $24",
+   "text": "3 Breeding Farm · Mammorest Green / Purple 38.0%raw 40.6% 35.6% → 0.1 9.5% ▼ 0.6 13,321 2ND +2 $28",
    "slug": "green-purple-mau-shroomer-noct",
    "list": [
     [
@@ -1694,7 +1694,7 @@
    "overviewText": ""
   },
   {
-   "text": "4 Chillet · Relaxaurus Blue / Purple 54.2%raw 53.5% 52.2% · 7.1% · 9,985 $87",
+   "text": "4 Chillet · Relaxaurus Blue / Purple 54.2%raw 53.5% 52.2% · 7.1% · 9,985 $106",
    "slug": "blue-purple-chillet-relaxaurus",
    "list": [],
    "usage": [],
@@ -1704,7 +1704,7 @@
    "overviewText": ""
   },
   {
-   "text": "5 Chillet · Elphidran Aqua Blue / Green 56.8%raw 56.1% 55.0% ▲ 0.4 5.1% ▼ 0.4 7,162 1ST +1 $84",
+   "text": "5 Chillet · Elphidran Aqua Blue / Green 56.8%raw 56.1% 55.0% ▲ 0.7 5.1% → 0.0 7,162 1ST +1 $95",
    "slug": "blue-green-pengullet-rocket-launcher-chillet",
    "list": [
     [
@@ -2053,7 +2053,7 @@
    "overviewText": ""
   },
   {
-   "text": "6 Chillet · Relaxaurus Red / Blue 51.5%raw 51.4% 49.7% ▲ 0.5 4.9% → 0.2 6,809 2ND +5 $54",
+   "text": "6 Chillet · Relaxaurus Red / Blue 51.5%raw 51.4% 49.7% ▼ 0.5 4.9% → 0.1 6,809 2ND +4 $66",
    "slug": "blue-red-chillet-relaxaurus-jormuntide-ignis",
    "list": [
     [
@@ -2494,7 +2494,7 @@
    "overviewText": ""
   },
   {
-   "text": "7 Sweepa · Swee Blue / Green 50.5%raw 50.5% 49.9% · 4.5% → 0.2 6,260 1ST +4 $40",
+   "text": "7 Sweepa · Swee Blue / Green 50.5%raw 50.5% 49.9% · 4.5% → 0.0 6,260 1ST +3 $39",
    "slug": "blue-green-pengullet-sweepa",
    "list": [
     [
@@ -2868,7 +2868,7 @@
    "overviewText": ""
   },
   {
-   "text": "8 Broncherry Aqua · Wooden Wall Blue / Purple 37.1%raw 38.2% 36.6% · 4.3% → 0.1 5,956 1ST +1 $7",
+   "text": "8 Broncherry Aqua · Wooden Wall Blue / Purple 37.1%raw 38.2% 36.6% · 4.3% → 0.2 5,956 1ST +2 $7",
    "slug": "blue-purple-broncherry-aqua-antique-mirror",
    "list": [
     [
@@ -3273,7 +3273,7 @@
    "overviewText": ""
   },
   {
-   "text": "9 Reindrix · Cryolinx Blue / Green 52.7%raw 53.5% 52.4% · 3.0% · 4,151 $78",
+   "text": "9 Reindrix · Cryolinx Blue / Green 52.7%raw 53.5% 52.4% · 3.0% · 4,151 $89",
    "slug": "blue-green-lamball-cattiva",
    "list": [],
    "usage": [],
@@ -3283,7 +3283,7 @@
    "overviewText": ""
   },
   {
-   "text": "10 Wixen Noct · Suzaku Aqua Blue / Purple 39.2%raw 41.3% 37.7% · 2.7% → 0.0 3,792 1ST +4 $49",
+   "text": "10 Wixen Noct · Suzaku Aqua Blue / Purple 39.2%raw 41.3% 37.7% · 2.7% ▲ 0.3 3,792 1ST +5 $54",
    "slug": "blue-purple-frostallion-foxcicle",
    "list": [
     [
@@ -3790,7 +3790,7 @@
    "overviewText": ""
   },
   {
-   "text": "11 Daedream's Necklace · Daedream Purple / Blue 38.0%raw 40.4% 37.5% · 1.6% → 0.2 2,288 2ND +2 $58",
+   "text": "11 Daedream's Necklace · Daedream Purple / Blue 38.0%raw 40.4% 37.5% · 1.6% ▲ 0.4 2,288 2ND +2 $65",
    "slug": "blue-purple-daedreams-necklace-daedream",
    "list": [
     [
@@ -4189,7 +4189,7 @@
    "overviewText": ""
   },
   {
-   "text": "13 Foxparks' Harness · Axel's Strategy Blue / Red 44.7%raw 47.5% 44.1% · 1.0% · 1,465 $63",
+   "text": "13 Foxparks' Harness · Axel's Strategy Blue / Red 44.7%raw 47.5% 44.1% · 1.0% · 1,465 $74",
    "slug": "blue-red-foxparks-foxparks-harness",
    "list": [],
    "usage": [],
@@ -4209,7 +4209,7 @@
    "overviewText": ""
   },
   {
-   "text": "15 Coal Quarry · Blazehowl Noct Red / Purple 44.3%raw 47.7% 44.0% · 1.0% · 1,331 2ND +3 $49",
+   "text": "15 Coal Quarry · Blazehowl Noct Red / Purple 44.3%raw 47.7% 44.0% · 1.0% · 1,331 2ND +4 $57",
    "slug": "purple-red-pump-action-shotgun-menasting",
    "list": [
     [
@@ -4510,7 +4510,7 @@
    "overviewText": ""
   },
   {
-   "text": "16 Reptyro · Single-Shot Rifle Blue / Red 39.7%raw 43.8% 38.3% · 0.8% · 1,128 $62",
+   "text": "16 Reptyro · Single-Shot Rifle Blue / Red 39.7%raw 43.8% 38.3% · 0.8% · 1,128 $72",
    "slug": "blue-red-chillet-relaxaurus",
    "list": [],
    "usage": [],
@@ -4550,7 +4550,7 @@
    "overviewText": ""
   },
   {
-   "text": "20 Daedream's Necklace · Lamp Purple / Green 30.2%raw 35.3% 30.0% · 0.6% · 861 $45",
+   "text": "20 Daedream's Necklace · Lamp Purple / Green 30.2%raw 35.3% 30.0% · 0.6% · 861 $53",
    "slug": "green-purple-daedream",
    "list": [],
    "usage": [],
@@ -4560,7 +4560,7 @@
    "overviewText": ""
   },
   {
-   "text": "21 Leezpunk · Shadowbeak Purple / Blue 31.1%raw 33.0% 31.1% · 0.6% · 799 $59",
+   "text": "21 Leezpunk · Shadowbeak Purple / Blue 31.1%raw 33.0% 31.1% · 0.6% · 799 $66",
    "slug": "blue-purple-leezpunk-shadowbeak",
    "list": [],
    "usage": [],
@@ -4590,7 +4590,7 @@
    "overviewText": ""
   },
   {
-   "text": "24 Digtoise · Pal Sphere Blue / Green 36.5%raw 41.8% 36.5% · 0.5% · 742 $46",
+   "text": "24 Digtoise · Pal Sphere Blue / Green 36.5%raw 41.8% 36.5% · 0.5% · 742 $45",
    "slug": "blue-green-pengullet-rocket-launcher-pengullet",
    "list": [],
    "usage": [],
@@ -4821,7 +4821,7 @@
    "overviewText": ""
   },
   {
-   "text": "26 Frostallion · Pengullet Blue 44.2%raw 45.0% 44.2% · 0.5% · 713 1ST +18 $26",
+   "text": "26 Frostallion · Pengullet Blue 44.2%raw 45.0% 44.2% · 0.5% · 713 1ST +19 $25",
    "slug": "blue-water-fountain-sweepa",
    "list": [
     [
@@ -5086,7 +5086,7 @@
    "overviewText": ""
   },
   {
-   "text": "28 Foxparks · Pyrin Noct Purple / Red 30.7%raw 37.7% 30.7% · 0.5% · 663 $44",
+   "text": "28 Foxparks · Pyrin Noct Purple / Red 30.7%raw 37.7% 30.7% · 0.5% · 663 $52",
    "slug": "purple-red-foxparks-kitsun",
    "list": [],
    "usage": [],
@@ -5146,7 +5146,7 @@
    "overviewText": ""
   },
   {
-   "text": "34 Ragnahawk · Rayhound Red 35.7%raw 44.8% 35.7% · 0.1% · 201 $10",
+   "text": "34 Ragnahawk · Rayhound Red 35.7%raw 44.8% 35.7% · 0.1% · 201 $11",
    "slug": "red-foxparks",
    "list": [
     [
@@ -5304,7 +5304,7 @@
    "overviewText": ""
   },
   {
-   "text": "35 Shadowbeak · Zoe's Strategy Purple 22.7%raw 32.2% 22.7% · 0.1% · 183 $31",
+   "text": "35 Shadowbeak · Zoe's Strategy Purple 22.7%raw 32.2% 22.7% · 0.1% · 183 $37",
    "slug": "purple-helzephyr-blazehowl-noct",
    "list": [],
    "usage": [],
