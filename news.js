@@ -1,6 +1,6 @@
 // Palworld OCG news — built by tools/news (official site, palworldtcg.gg spoilers, palify sets, web search for X posts and leaks)
 window.PAL_NEWS = {
-"updated": "2026-12-12 19:33",
+"updated": "2026-12-13 01:33",
 "upSets": [
 {
 "code": "BP03",
@@ -287,6 +287,15 @@ window.PAL_NEWS = {
 "isNew": false
 },
 {
+"src": "x",
+"date": "2026-09-16",
+"title": "📢#パルワールドカードゲーム イラスト公開🎉 ブースターパック第2弾「目覚めし伝説」に収録される「サヤ」のイラストを公開！",
+"text": "",
+"url": "https://x.com/PalworldOCG/status/2100026883928948800",
+"img": "",
+"isNew": true
+},
+{
 "src": "official",
 "date": "2026-09-11",
 "title": "Booster Pack \"Eternal Ascent\" Preorders Now Available!",
@@ -490,15 +499,6 @@ window.PAL_NEWS = {
 "title": "Palworld OFFICIAL CARD GAME is officially launched and NOW ON SALE — worldwide simultaneous release in English, Japanese, and Simplified Chinese",
 "text": "",
 "url": "https://x.com/PalworldOCG_EN/status/2082722870200012875",
-"img": "",
-"isNew": false
-},
-{
-"src": "x",
-"date": "2026-07-30",
-"title": "Ready to master the game? In line with our official launch, the full Comprehensive Rules and Q&A page for the Palworld OFFICIAL CARD GAME are now live!",
-"text": "",
-"url": "https://x.com/PalworldOCG_EN/status/2082783268680954287",
 "img": "",
 "isNew": false
 },
