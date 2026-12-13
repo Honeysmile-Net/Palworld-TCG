@@ -300,6 +300,7 @@ window.PAL_EVENTS = {
     { time:'8:00 PM GMT+7', title:'[EN][Weekly] Palworld OFFICIAL CARD GAME - January 2027 Shop Tournament · Event ID 1083269 · first-come · รับ 8 คน', place:'WAKE UP Card Game', addr:'R3M8+4HM Liap Klong Prapa Tambon Bo Phlap, Mueang Nakhon Pathom District, Nakhon Pathom 73000, Thailand, Nakhon Pathom, 73000, Thailand' },
   ],
   '2027-1-30': [
+    { time:'ทั้งวัน', title:'🎉 Booster Eternal Ascent (BP03) วางขาย (EN) · เดิมประกาศ 29 ม.ค. มีข่าวเลื่อนเป็น 30 ม.ค. · เช็กกับร้านอีกที', place:'ร้านการ์ดทั่วไป', addr:'' },
     { time:'10:00 AM GMT+7', title:'[EN][Weekly] Palworld OFFICIAL CARD GAME - January 2027 Shop Tournament · Event ID 1082827 · first-come · รับ 16 คน', place:'Tanoshii Café', addr:'หมู่ที่ 3 61/29 หมู่บ้าน City Park Ban Suan-Phraya Sattcha 4 Alley, Ban Suan, อ.เมือง Chon Buri 20000, Thailand, Chonburi, 20000, Thailand' },
     { time:'1:00 PM GMT+7', title:'[EN] Palworld OFFICIAL CARD GAME - Challengers Cup Season 2 (January 2027) · Event ID 1106470 · first-come · รับ 32 คน', place:'Magic Dojo', addr:'Vanilla Moon ชั้น 4, 265 ถ. จันทน์ แขวงทุ่งวัดดอน เขตสาทร กรุงเทพมหานคร, Bangkok, 10120, Thailand' },
     { time:'1:30 PM GMT+7', title:'[EN][Weekly] Palworld OFFICIAL CARD GAME - January 2027 Shop Tournament · Event ID 1098609 · first-come · รับ 8 คน', place:'GAP7CARD', addr:'74/117 Tha Pho Road Tha Wang Subdistrict, Mueang Nakhon Si Thammarat District, Nakhon Si Thammarat Province, Nakhon Si Thammarat, 80000, Thailand' },
