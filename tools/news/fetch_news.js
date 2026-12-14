@@ -26,7 +26,7 @@ const { chromium } = require('playwright'); const fs = require('fs');
       for (let i = 0; i < T.length; i++) if (/^(BP|TD|PR|SS|EB|SOUL)\d*$/.test(T[i]) && /cards$/.test(T[i + 3] || '')) r.push({ code: T[i], name: T[i + 1], type: T[i + 2], count: T[i + 3] }); return r; });
   } catch (e) { console.log('sets fail', e.message.slice(0, 80)); }
   // upcoming sets on palify (not yet in the binder)
-  const KNOWN = ['BP01', 'BP02', 'PR', 'SS01', 'TD01', 'TD02'];
+  const KNOWN = ['BP01', 'BP02', 'PR', 'SS01', 'TD01', 'TD02', 'TD03', 'TD04'];
   out.upcoming = [];
   for (const st of out.sets.filter(x => !KNOWN.includes(x.code))) {
     try { await go('https://palify.org/set/' + st.code.toLowerCase());
@@ -37,7 +37,7 @@ const { chromium } = require('playwright'); const fs = require('fs');
   }
   // upcoming sets on palworldtcg.gg (release date, how many cards revealed, revealed cards)
   out.upSets = [];
-  const codes = [...new Set(['bp03', 'td03', 'td04'].concat(out.sets.filter(x => !KNOWN.includes(x.code)).map(x => x.code.toLowerCase())))];
+  const codes = [...new Set(['bp03'].concat(out.sets.filter(x => !KNOWN.includes(x.code)).map(x => x.code.toLowerCase())))];
   for (const c of codes) {
     try { await go('https://palworldtcg.gg/set/' + c);
       const r = await p.evaluate(() => { const T = document.body.innerText; if (!/UPCOMING/.test(T)) return null;

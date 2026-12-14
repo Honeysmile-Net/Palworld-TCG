@@ -3,7 +3,10 @@
 import json, re, sys, datetime
 cur, prev, dated, stamp, pstamp, out = sys.argv[1:7]
 codes = {re.sub(r'[^a-z0-9]', '', c.lower()): c for c in json.load(open('codes.json'))}
-D = [x for x in json.load(open(cur)) if x.get('bp2', 0) > 0 and x.get('total', 0) >= 40]
+# deck counts if it uses BP02 or the newer legal sets TD03/TD04 (legal from Dec 2026)
+NEWSET = re.compile(r'^(bp02|td03|td04)-')
+fmt = lambda x: x.get('bp2', 0) > 0 or any(NEWSET.match(c[0]) for c in x.get('cards', []))
+D = [x for x in json.load(open(cur)) if fmt(x) and x.get('total', 0) >= 40]
 P = {x['id']: x for x in json.load(open(prev))}
 old3 = {}
 DT = {}
