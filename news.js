@@ -1,6 +1,6 @@
 // Palworld OCG news — built by tools/news (official site, palworldtcg.gg spoilers, palify sets, web search for X posts and leaks)
 window.PAL_NEWS = {
-"updated": "2026-12-16 07:35",
+"updated": "2026-12-16 13:33",
 "upSets": [
 {
 "code": "BP03",
@@ -11,6 +11,15 @@ window.PAL_NEWS = {
 }
 ],
 "items": [
+{
+"src": "x",
+"date": "2026-12-11",
+"title": "先行体験会の詳細はこちら / 全国講習会の詳細はこちら / 第２回木谷カップの詳細はこちら",
+"text": "",
+"url": "https://x.com/PalworldOCG/status/2131313051618144429",
+"img": "",
+"isNew": true
+},
 {
 "src": "x",
 "date": "2026-12-04",
@@ -467,15 +476,6 @@ window.PAL_NEWS = {
 "title": "Sign up for the Palworld OFFICIAL CARD GAME Shop Tournaments and Grand Release Tournament this August at all official tournament stores!",
 "text": "",
 "url": "https://x.com/PalworldOCG_EN/status/2082994663112261832",
-"img": "",
-"isNew": false
-},
-{
-"src": "x",
-"date": "2026-07-31",
-"title": "Put your Pals to work on the tabletop. 🔫 Palworld Official Card Game Booster Pack 01 is OUT NOW! Open packs. Collect Pals. Dominate matches.",
-"text": "",
-"url": "https://x.com/PalworldOCG_EN/status/2083090531069104566",
 "img": "",
 "isNew": false
 },
