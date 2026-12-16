@@ -1,6 +1,6 @@
 // Palworld OCG news — built by tools/news (official site, palworldtcg.gg spoilers, palify sets, web search for X posts and leaks)
 window.PAL_NEWS = {
-"updated": "2026-12-16 13:33",
+"updated": "2026-12-16 19:33",
 "upSets": [
 {
 "code": "BP03",
@@ -17,6 +17,15 @@ window.PAL_NEWS = {
 "title": "先行体験会の詳細はこちら / 全国講習会の詳細はこちら / 第２回木谷カップの詳細はこちら",
 "text": "",
 "url": "https://x.com/PalworldOCG/status/2131313051618144429",
+"img": "",
+"isNew": true
+},
+{
+"src": "web",
+"date": "2026-12-06",
+"title": "Palworld Center: Tokyo Winter recap: 5 Eternal Ascent cards, an official store in Akihabara, and a Players Meeting in Aichi",
+"text": "การ์ด BP03: Necromus SSP, Paladius SSP, Orserk R, Saya's secret plan SP, Arena showdown U (ชื่ออังกฤษเป็นคำแปลของเว็บ)",
+"url": "https://palworldcenter.com/news/tokyo-winter-recap",
 "img": "",
 "isNew": true
 },
@@ -46,6 +55,15 @@ window.PAL_NEWS = {
 "url": "https://x.com/PalworldOCG_EN/status/2128202547068301608",
 "img": "",
 "isNew": false
+},
+{
+"src": "web",
+"date": "2026-12-03",
+"title": "ICv2: New 'Palworld: Official Card Game' Release Incoming",
+"text": "Upgrade Set Vol.1 วางขาย 27 มี.ค. 2027",
+"url": "https://icv2.com/articles/news/view/64018/new-palworld-official-card-game-release-incoming",
+"img": "",
+"isNew": true
 },
 {
 "src": "x",
@@ -458,24 +476,6 @@ window.PAL_NEWS = {
 "title": "パルワールド オフィシャルカードゲーム公式: ✨#パルワールドカードゲーム 実物カード紹介✨ ブースターパック「パルパゴスの夜明け」に収録される OSR「竜を呼ぶ声」",
 "text": "",
 "url": "https://x.com/PalworldOCG/status/2084927392569549203",
-"img": "",
-"isNew": false
-},
-{
-"src": "x",
-"date": "2026-07-31",
-"title": "Palworld OFFICIAL CARD GAME is officially launched and NOW ON SALE! Collect your favorite Pals, build devastating decks, and command the field like never before.",
-"text": "",
-"url": "https://x.com/PalworldOCG_EN/status/2083090531022995819",
-"img": "",
-"isNew": false
-},
-{
-"src": "x",
-"date": "2026-07-31",
-"title": "Sign up for the Palworld OFFICIAL CARD GAME Shop Tournaments and Grand Release Tournament this August at all official tournament stores!",
-"text": "",
-"url": "https://x.com/PalworldOCG_EN/status/2082994663112261832",
 "img": "",
 "isNew": false
 },
