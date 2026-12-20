@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20T13:44:00.000Z",
+  "version": "2026-12-20T14:25:00.000Z",
   "note": "Palworld binder save file — แก้ไฟล์นี้แล้ว push ขึ้น GitHub ได้เลย ไม่ต้องแตะโค้ดหน้าเว็บ",
   "titles": {
     "cards": 343,
@@ -720,14 +720,14 @@
       "w-soul-18",
       "w-td03-010tsr",
       "w-td03-017tsr",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
+      "w-soul-19",
+      "w-soul-15",
+      "w-soul-17",
+      "w-soul-17",
+      "w-td03-013tsr",
+      "w-td03-013tsr",
+      "w-td03-005tsr",
+      "w-td03-010tsr"
     ],
     [
       "chillet-rr",
