@@ -1,6 +1,6 @@
 // Palworld OCG news — built by tools/news (official site, palworldtcg.gg spoilers, palify sets, web search for X posts and leaks)
 window.PAL_NEWS = {
-"updated": "2026-12-20 07:33",
+"updated": "2026-12-20 13:33",
 "upSets": [
 {
 "code": "BP03",
@@ -81,7 +81,7 @@ window.PAL_NEWS = {
 "text": "พรีวิวชุด Eternal Ascent: Trial Deck 2 ชุด (18 ธ.ค. 2026), บูสเตอร์ และระบบใหม่ Rank Up",
 "url": "https://therottenusagi.com/games/palworld-tcg-everything-you-need-to-know-about-eternal-ascent",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "x",
@@ -216,7 +216,7 @@ window.PAL_NEWS = {
 "text": "สรุปสเปก ของในกล่อง และความหายากของชุด Eternal Ascent",
 "url": "https://card-binder.com/blogs/palworld-news-updates/palworld-official-card-game-eternal-ascent-release-date-trial-decks-everything-we-know",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "fb",
