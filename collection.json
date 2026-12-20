@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-20T13:42:00.000Z",
+  "version": "2026-12-20T13:44:00.000Z",
   "note": "Palworld binder save file — แก้ไฟล์นี้แล้ว push ขึ้น GitHub ได้เลย ไม่ต้องแตะโค้ดหน้าเว็บ",
   "titles": {
     "cards": 343,
@@ -401,7 +401,10 @@
     "w-td03-021": 6,
     "w-td03-022": 6,
     "w-td03-005tsr": 1,
-    "w-td03-013tsr": 2
+    "w-td03-013tsr": 2,
+    "w-soul-17": 2,
+    "w-soul-15": 1,
+    "w-soul-19": 1
   },
   "rarity": {},
   "deck": {},
