@@ -1,6 +1,6 @@
 // Palworld OCG news — built by tools/news (official site, palworldtcg.gg spoilers, palify sets, web search for X posts and leaks)
 window.PAL_NEWS = {
-"updated": "2026-12-21 01:33",
+"updated": "2026-12-21 07:33",
 "upSets": [
 {
 "code": "BP03",
@@ -45,7 +45,7 @@ window.PAL_NEWS = {
 "text": "สรุปจาก Palworld Center (ไม่ใช่ข้อความโพสต์ตรงตัว)",
 "url": "https://x.com/PalworldOCG_EN/status/2133381675358785967",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "x",
@@ -54,7 +54,7 @@ window.PAL_NEWS = {
 "text": "สรุปจาก Palworld Center (ไม่ใช่ข้อความโพสต์ตรงตัว)",
 "url": "https://x.com/PalworldOCG_EN/status/2133491296115495324",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "x",
@@ -63,7 +63,7 @@ window.PAL_NEWS = {
 "text": "สรุปจาก Palworld Center (ไม่ใช่ข้อความโพสต์ตรงตัว)",
 "url": "https://x.com/PalworldOCG_EN/status/2133491243544154520",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "web",
@@ -72,7 +72,7 @@ window.PAL_NEWS = {
 "text": "Trial Deck 2 ชุดวางขาย 18 ธ.ค. 2026 มีผู้เล่นเดโมทั่วโลกเกิน 30,000 คน",
 "url": "https://palworldcenter.com/news/eternal-ascent-trial-decks-launch",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "web",
@@ -90,7 +90,7 @@ window.PAL_NEWS = {
 "text": "สรุปจาก Palworld Center (ไม่ใช่ข้อความโพสต์ตรงตัว)",
 "url": "https://x.com/PalworldOCG/status/2133158548276486159",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "x",
@@ -99,7 +99,7 @@ window.PAL_NEWS = {
 "text": "สรุปจาก Palworld Center (ไม่ใช่ข้อความโพสต์ตรงตัว)",
 "url": "https://x.com/PalworldOCG/status/2133158399399342426",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "x",
@@ -108,7 +108,7 @@ window.PAL_NEWS = {
 "text": "สรุปจาก Palworld Center (ไม่ใช่ข้อความโพสต์ตรงตัว)",
 "url": "https://x.com/PalworldOCG/status/2133158062286356509",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "x",
@@ -117,7 +117,7 @@ window.PAL_NEWS = {
 "text": "สรุปจาก Palworld Center (ไม่ใช่ข้อความโพสต์ตรงตัว)",
 "url": "https://x.com/PalworldOCG/status/2133172718988149235",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "x",
@@ -126,7 +126,7 @@ window.PAL_NEWS = {
 "text": "สรุปจาก Palworld Center (ไม่ใช่ข้อความโพสต์ตรงตัว)",
 "url": "https://x.com/PalworldOCG/status/2133157683675197545",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "x",
@@ -135,7 +135,7 @@ window.PAL_NEWS = {
 "text": "สรุปจาก Palworld Center (ไม่ใช่ข้อความโพสต์ตรงตัว)",
 "url": "https://x.com/PalworldOCG_EN/status/2133094784315310194",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "web",
@@ -144,7 +144,7 @@ window.PAL_NEWS = {
 "text": "BP04 『双華の幻想曲』 วางจำหน่ายพร้อมกันทั่วโลก 29 เม.ย. 2027 ยังไม่มีการ์ดเปิดเผย",
 "url": "https://palworldcenter.com/news/nightbloom-waltz-bp04-palka-news-day4",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "x",
