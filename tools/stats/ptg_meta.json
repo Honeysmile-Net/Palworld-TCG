@@ -3,7 +3,7 @@
  "games": "",
  "rows": [
   {
-   "text": "1 Foxparks' Harness · Foxparks Red / Blue 58.4%raw 55.3% 55.4% ▼▼ 1.6 30.4% ▼▼ 1.6 42,567 1ST +3 $18",
+   "text": "1 Foxparks' Harness · Foxparks Red / Blue 58.4%raw 55.3% 55.4% ▼ 1.1 30.4% ▼▼ 2.7 42,567 1ST +2 $18",
    "slug": "blue-red-faleris-stun-baton",
    "list": [
     [
@@ -554,7 +554,7 @@
    "overviewText": ""
   },
   {
-   "text": "2 Tombat · Bushi Noct Red / Purple 55.3%raw 54.5% 53.2% · 13.4% → 0.2 18,761 1ST +1 $35",
+   "text": "2 Tombat · Bushi Noct Red / Purple 55.3%raw 54.5% 53.2% · 13.4% → 0.1 18,761 1ST +1 $35",
    "slug": "purple-red-improved-furnace-mossanda-luxs-grenade-launcher",
    "list": [
     [
@@ -1101,7 +1101,7 @@
    "overviewText": ""
   },
   {
-   "text": "3 Breeding Farm · Mammorest Green / Purple 38.0%raw 40.6% 35.6% · 9.5% ▼▼ 2.1 13,321 2ND +4 $24",
+   "text": "3 Breeding Farm · Mammorest Green / Purple 38.0%raw 40.6% 35.6% · 9.5% ▼▼ 2.0 13,321 2ND +4 $24",
    "slug": "green-purple-mau-shroomer-noct",
    "list": [
     [
@@ -1704,7 +1704,7 @@
    "overviewText": ""
   },
   {
-   "text": "5 Chillet · Elphidran Aqua Blue / Green 56.8%raw 56.1% 55.0% · 5.1% ▼ 1.4 7,162 1ST +1 $81",
+   "text": "5 Chillet · Elphidran Aqua Blue / Green 56.8%raw 56.1% 55.0% · 5.1% ▼▼ 1.5 7,162 1ST +2 $81",
    "slug": "blue-green-pengullet-rocket-launcher-chillet",
    "list": [
     [
@@ -2053,7 +2053,7 @@
    "overviewText": ""
   },
   {
-   "text": "6 Chillet · Relaxaurus Red / Blue 51.5%raw 51.4% 49.7% ▲ 1.1 4.9% ▼ 0.4 6,809 2ND +5 $54",
+   "text": "6 Chillet · Relaxaurus Red / Blue 51.5%raw 51.4% 49.7% · 4.9% ▼ 1.0 6,809 2ND +4 $54",
    "slug": "blue-red-chillet-relaxaurus-jormuntide-ignis",
    "list": [
     [
@@ -2494,7 +2494,7 @@
    "overviewText": ""
   },
   {
-   "text": "7 Sweepa · Swee Blue / Green 50.5%raw 50.5% 49.9% · 4.5% ▲▲ 2.3 6,260 2ND +0 $37",
+   "text": "7 Sweepa · Swee Blue / Green 50.5%raw 50.5% 49.9% ▲ 0.5 4.5% ▲▲ 2.5 6,260 2ND +0 $37",
    "slug": "blue-green-pengullet-sweepa",
    "list": [
     [
@@ -2868,7 +2868,7 @@
    "overviewText": ""
   },
   {
-   "text": "8 Broncherry Aqua · Wooden Wall Blue / Purple 37.1%raw 38.2% 36.6% · 4.3% → 0.1 5,956 1ST +2 $7",
+   "text": "8 Broncherry Aqua · Wooden Wall Blue / Purple 37.1%raw 38.2% 36.6% · 4.3% → 0.3 5,956 1ST +2 $7",
    "slug": "blue-purple-broncherry-aqua-antique-mirror",
    "list": [
     [
@@ -3283,7 +3283,7 @@
    "overviewText": ""
   },
   {
-   "text": "10 Wixen Noct · Suzaku Aqua Blue / Purple 39.2%raw 41.3% 37.7% · 2.7% → 0.2 3,792 1ST +4 $46",
+   "text": "10 Wixen Noct · Suzaku Aqua Blue / Purple 39.2%raw 41.3% 37.7% · 2.7% → 0.1 3,792 1ST +4 $46",
    "slug": "blue-purple-frostallion-foxcicle",
    "list": [
     [
@@ -3790,7 +3790,7 @@
    "overviewText": ""
   },
   {
-   "text": "11 Daedream's Necklace · Daedream Purple / Blue 38.0%raw 40.4% 37.5% · 1.6% ▼ 0.4 2,288 1ST +1 $55",
+   "text": "11 Daedream's Necklace · Daedream Purple / Blue 38.0%raw 40.4% 37.5% · 1.6% ▼ 0.6 2,288 1ST +1 $55",
    "slug": "blue-purple-daedreams-necklace-daedream",
    "list": [
     [
@@ -4209,7 +4209,7 @@
    "overviewText": ""
   },
   {
-   "text": "15 Coal Quarry · Blazehowl Noct Red / Purple 44.3%raw 47.7% 44.0% · 1.0% · 1,331 2ND +6 $48",
+   "text": "15 Coal Quarry · Blazehowl Noct Red / Purple 44.3%raw 47.7% 44.0% · 1.0% · 1,331 2ND +7 $48",
    "slug": "purple-red-pump-action-shotgun-menasting",
    "list": [
     [
@@ -4821,7 +4821,7 @@
    "overviewText": ""
   },
   {
-   "text": "26 Frostallion · Pengullet Blue 44.2%raw 45.0% 44.2% · 0.5% · 713 1ST +15 $23",
+   "text": "26 Frostallion · Pengullet Blue 44.2%raw 45.0% 44.2% · 0.5% · 713 1ST +17 $23",
    "slug": "blue-water-fountain-sweepa",
    "list": [
     [
@@ -5306,10 +5306,181 @@
   {
    "text": "35 Shadowbeak · Zoe's Strategy Purple 22.7%raw 32.2% 22.7% · 0.1% · 183 $31",
    "slug": "purple-helzephyr-blazehowl-noct",
-   "list": [],
-   "usage": [],
-   "tier": "",
-   "wr": "",
+   "list": [
+    [
+     "bp01-073-helzephyr-wings-of-the-moonless-night",
+     4
+    ],
+    [
+     "bp01-074-shadowbeak-seed-of-despair",
+     2
+    ],
+    [
+     "bp01-077-pyrin-noct-steed-of-azure-flames",
+     4
+    ],
+    [
+     "bp01-080-daedream-first-slumber",
+     4
+    ],
+    [
+     "bp01-082-daedream-deep-slumber",
+     4
+    ],
+    [
+     "bp01-088-lamp",
+     2
+    ],
+    [
+     "bp01-090-medieval-medicine-workbench",
+     3
+    ],
+    [
+     "bp01-094-daedream-s-necklace",
+     4
+    ],
+    [
+     "bp01-095-zoe-s-strategy",
+     3
+    ],
+    [
+     "bp02-073-frostallion-noct-eternal-darkness",
+     2
+    ],
+    [
+     "bp02-074-selyne-saya-s-moonlit-beacon",
+     2
+    ],
+    [
+     "bp02-076-prixter-nightfall-stinger",
+     4
+    ],
+    [
+     "bp02-085-bushi-noct-blade-of-regret",
+     4
+    ],
+    [
+     "bp02-088-chandelier",
+     3
+    ],
+    [
+     "bp02-095-saya-s-crescent-moon",
+     3
+    ],
+    [
+     "td02-017-blazehowl-noct-darkflame-defender",
+     2
+    ]
+   ],
+   "usage": [
+    [
+     "bp01-082-daedream-deep-slumber",
+     33.5,
+     10.8
+    ],
+    [
+     "bp01-094-daedream-s-necklace",
+     32.9,
+     7
+    ],
+    [
+     "bp01-080-daedream-first-slumber",
+     33.5,
+     10
+    ],
+    [
+     "bp01-074-shadowbeak-seed-of-despair",
+     33.1,
+     8.9
+    ],
+    [
+     "bp01-088-lamp",
+     33.1,
+     -0.4
+    ],
+    [
+     "bp01-077-pyrin-noct-steed-of-azure-flames",
+     33.1,
+     11.1
+    ],
+    [
+     "bp01-095-zoe-s-strategy",
+     33.1,
+     -1.4
+    ],
+    [
+     "bp02-095-saya-s-crescent-moon",
+     33.1,
+     3.2
+    ],
+    [
+     "td02-017-blazehowl-noct-darkflame-defender",
+     33.1,
+     5.5
+    ],
+    [
+     "bp01-089-shoddy-bed",
+     35.4,
+     14.9
+    ],
+    [
+     "bp02-073-frostallion-noct-eternal-darkness",
+     25.8,
+     -0.3
+    ],
+    [
+     "bp01-079-depresso-late-night-hustler",
+     38.3,
+     10.9
+    ],
+    [
+     "bp01-073-helzephyr-wings-of-the-moonless-night",
+     34.2,
+     9.6
+    ],
+    [
+     "td02-014-leezpunk-treasure-bandit",
+     26.6,
+     -6.6
+    ],
+    [
+     "bp02-085-bushi-noct-blade-of-regret",
+     30.8,
+     9.1
+    ],
+    [
+     "bp02-074-selyne-saya-s-moonlit-beacon",
+     34.8,
+     -3.8
+    ],
+    [
+     "bp01-084-menasting-darkness-dwelling-scorpion",
+     28.7,
+     -1.8
+    ],
+    [
+     "bp01-090-medieval-medicine-workbench",
+     22.5,
+     -9.4
+    ],
+    [
+     "bp02-094-zoe-s-gambit",
+     35.6,
+     -9.3
+    ],
+    [
+     "td02-021-strike-from-the-darkness",
+     35.2,
+     10.4
+    ],
+    [
+     "bp02-088-chandelier",
+     37.8,
+     -8.1
+    ]
+   ],
+   "tier": "D",
+   "wr": "32.2",
    "first": "",
    "overviewText": ""
   },
