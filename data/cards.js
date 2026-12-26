@@ -602,8 +602,8 @@ const WISH_ROWS = [
   ['BP01-099','Direhowl','Proud Fang',3,'gray','C','Pal/Colorless'],
   // Soul (Dawn of Palpagos) — การ์ดวิญญาณ ไม่นับในเด็ค 50 ใบ
   ['SOUL-01','Soul','Red Blue · PR',0,'red','SOUL','Soul','','','','',{ code:'PR-SOUL-006', file:'Soul Red Blue' }],
-  ['SOUL-02','Soul','Green Purple · PR',0,'green','SOUL','Soul','','','','',{ code:'PR-SOUL-005', file:'Soul Green Purple' }],
-  ['SOUL-03','Soul','Purple Foil · PR',0,'gold','SOUL','Soul','','','','',{ code:'PR-SOUL-007', file:'Soul Foil' }],
+  ['SOUL-02','Soul','Purple Foil · PR',0,'gold','SOUL','Soul','','','','',{ code:'PR-SOUL-005', file:'Soul Foil' }],
+  ['SOUL-03','Soul','Green Purple · PR',0,'green','SOUL','Soul','','','','',{ code:'PR-SOUL-007', file:'Soul Green Purple' }],
   ['SOUL-05','Soul','ESOUL-001 · TD',0,'gray','SOUL','Soul','','','','',{ code:'ESOUL-001', file:'Soul ESOUL-001' }],
   ['SOUL-06','Soul','ESOUL-002 · SSS',0,'gold','SOUL','Soul','','','','',{ code:'ESOUL-002', file:'Soul ESOUL-002' }],
   ['SOUL-07','Soul','ESOUL-003 · PR',0,'gray','SOUL','Soul','','','','',{ code:'ESOUL-003', file:'Soul ESOUL-003' }],
