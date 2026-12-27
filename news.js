@@ -1,6 +1,6 @@
 // Palworld OCG news — built by tools/news (official site, palworldtcg.gg spoilers, palify sets, web search for X posts and leaks)
 window.PAL_NEWS = {
-"updated": "2026-12-27 01:32",
+"updated": "2026-12-27 07:33",
 "upSets": [
 {
 "code": "BP03",
@@ -27,7 +27,7 @@ window.PAL_NEWS = {
 "text": "ฐานมี 4 ใบขึ้นไปลดค่า 2 · ท้ายเทิร์นคืนการ์ดในฐานเรา 1 ใบขึ้นมือ แล้วคู่แข่งต้องคืน Pal ของตัวเอง 1 ตัวขึ้นมือ",
 "url": "https://x.com/PalworldOCG_EN",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "official",
@@ -180,7 +180,7 @@ window.PAL_NEWS = {
 "text": "Gear ในมือลดค่า 3 (ไม่ต่ำกว่า 1) · Gear ทุกชิ้นได้สกิล [พักการ์ดนี้] เลือก Pal 1 ตัว Strike +1 จนจบเทิร์น",
 "url": "https://x.com/PalworldOCG_EN/status/2129652095498289647",
 "img": "",
-"isNew": true
+"isNew": false
 },
 {
 "src": "web",
