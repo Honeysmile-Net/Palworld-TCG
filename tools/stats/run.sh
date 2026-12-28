@@ -20,10 +20,20 @@ OK_T=$(python3 -I -c "
 import json,os
 print(1 if os.path.exists('ptg_meta_new.json') and len(json.load(open('ptg_meta_new.json'))['rows'])>=10 else 0)")
 [ "$OK_T" = 1 ] && mv ptg_meta_new.json ptg_meta.json
+echo "== Palify metagame"; rm -f pmeta_new.json; timeout 300 node pmeta_scrape.js > pmeta_scrape.log 2>&1; tail -1 pmeta_scrape.log
+OK_M=$(STAMP="$STAMP" python3 -I -c "
+import json,os
+if not os.path.exists('pmeta_new.json'): print(0); raise SystemExit
+d=json.load(open('pmeta_new.json')); ok=len(d['field'].get('14d',[]))>=10 and len(d['mx'])>=6 and len(d['board'])>=6
+d['stamp']=os.environ['STAMP']
+if ok: json.dump(d,open('pmeta_new.json','w'),ensure_ascii=False)
+print(1 if ok else 0)")
+[ "$OK_M" = 1 ] && mv pmeta_new.json pmeta.json
 if [ "$OK_P" = 1 ]; then
   python3 -I build_meta.py decks_new.json decks.json ids_dated.json "$STAMP" "$PREV" ../../meta.js && mv decks_new.json decks.json && echo "$STAMP" > stamp.txt
 else
   echo "Palify ไม่ครบ — ใช้ข้อมูล Palify เดิมใน meta.js"
 fi
 python3 -I build_ptg.py ptg_meta.json ../../meta.js
-echo "RESULT palify=$OK_P ptg=$OK_T stamp=$STAMP"
+python3 -I build_pmeta.py pmeta.json ../../meta.js
+echo "RESULT palify=$OK_P ptg=$OK_T pmeta=$OK_M stamp=$STAMP"

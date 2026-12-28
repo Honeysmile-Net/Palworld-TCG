@@ -9,3 +9,4 @@ tools/prices/*.log
 tools/news/fetch.log
 tools/news/news_raw.json
 news/img/
+tools/stats/pmeta_new.json
