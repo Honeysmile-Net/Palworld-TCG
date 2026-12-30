@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T10:40:49.000Z",
+  "version": "2026-12-30T10:43:03.000Z",
   "note": "Palworld binder save file — แก้ไฟล์นี้แล้ว push ขึ้น GitHub ได้เลย ไม่ต้องแตะโค้ดหน้าเว็บ",
   "titles": {
     "cards": 343,
@@ -9,8 +9,8 @@
   "counts": {
     "astegon": 4,
     "aurora": 11,
-    "bench": 13,
-    "black-mkt": 8,
+    "bench": 16,
+    "black-mkt": 12,
     "blazehowl": 4,
     "chillet-rr": 7,
     "cryolinx": 12,
@@ -28,7 +28,7 @@
     "maraith": 14,
     "medical": 4,
     "menasting": 13,
-    "necklace": 11,
+    "necklace": 15,
     "pengullet-r": 5,
     "pengullet-sr": 1,
     "penking": 9,
@@ -36,7 +36,7 @@
     "relaxaurus": 6,
     "rocket": 8,
     "shadowbeak": 6,
-    "shoddy-bed": 8,
+    "shoddy-bed": 10,
     "sphere": 9,
     "strike": 4,
     "w-bp01-001": 5,
@@ -124,11 +124,11 @@
     "w-bp01-087": 11,
     "w-bp01-088": 9,
     "w-bp01-088sr": 2,
-    "w-bp01-091": 7,
-    "w-bp01-092": 5,
+    "w-bp01-091": 10,
+    "w-bp01-092": 8,
     "w-bp01-093": 9,
     "w-bp01-095osr": 5,
-    "w-bp01-096": 8,
+    "w-bp01-096": 10,
     "w-bp01-099": 6,
     "w-bp01-100": 7,
     "w-epr-001": 0,
@@ -1975,6 +1975,13 @@
     "w-bp01-083": 3,
     "menasting": 2,
     "w-bp01-081": 4,
-    "maraith": 4
+    "maraith": 4,
+    "w-bp01-096": 2,
+    "black-mkt": 4,
+    "necklace": 4,
+    "shoddy-bed": 2,
+    "w-bp01-091": 3,
+    "w-bp01-092": 3,
+    "bench": 3
   }
 }
