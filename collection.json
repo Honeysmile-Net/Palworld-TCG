@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T12:03:03.000Z",
+  "version": "2026-12-30T12:09:54.000Z",
   "note": "Palworld binder save file — แก้ไฟล์นี้แล้ว push ขึ้น GitHub ได้เลย ไม่ต้องแตะโค้ดหน้าเว็บ",
   "titles": {
     "cards": 343,
@@ -357,7 +357,6 @@
     "w-bp02-081": 29,
     "w-soul-12": 10,
     "w-td01-008tsr": 3,
-    "w-td02-014tsr": 1,
     "w-epr-027": 1,
     "w-epr-009": 1,
     "w-epr-007": 1,
@@ -474,7 +473,7 @@
       "w-bp02-008sr": 3,
       "w-bp02-008": 1,
       "w-bp02-012": 4,
-      "leezpunk": 3,
+      "leezpunk": 4,
       "w-td01-004": 3,
       "w-bp01-012-pr": 1,
       "w-bp01-012": 1,
@@ -487,13 +486,11 @@
       "w-bp01-020": 2,
       "w-bp02-021": 2,
       "w-td01-008tsr": 3,
-      "w-etd01-006": 1,
-      "w-td02-014tsr": 1
+      "w-etd01-006": 1
     },
     "RP Mossanda Lux Shroomer Noct Frostallion Noct · Rocket Launcher Furnace Burn": {
       "w-bp01-095osr": 4,
-      "w-td02-014tsr": 1,
-      "leezpunk": 3,
+      "leezpunk": 4,
       "w-bp02-073osr": 2,
       "w-bp02-077sr": 2,
       "w-bp02-077": 1,
@@ -578,8 +575,7 @@
       "w-td01-004": 4,
       "w-td01-008tsr": 3,
       "w-etd01-006": 1,
-      "w-td02-014tsr": 1,
-      "leezpunk": 3
+      "leezpunk": 4
     },
     "Masters League Kissimmee #3": {
       "w-bp01-005": 4,
