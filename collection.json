@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T11:37:17.000Z",
+  "version": "2026-12-30T11:38:15.000Z",
   "note": "Palworld binder save file — แก้ไฟล์นี้แล้ว push ขึ้น GitHub ได้เลย ไม่ต้องแตะโค้ดหน้าเว็บ",
   "titles": {
     "cards": 343,
@@ -18,7 +18,7 @@
     "daedream-first": 19,
     "depresso": 17,
     "elph-aqua": 8,
-    "elphidran": 11,
+    "elphidran": 17,
     "flyer": 8,
     "jorm-osr": 3,
     "jorm-r": 7,
@@ -129,8 +129,8 @@
     "w-bp01-093": 9,
     "w-bp01-095osr": 5,
     "w-bp01-096": 13,
-    "w-bp01-099": 6,
-    "w-bp01-100": 7,
+    "w-bp01-099": 13,
+    "w-bp01-100": 13,
     "w-epr-001": 0,
     "w-epr-003": 2,
     "w-epr-006": 3,
@@ -2012,6 +2012,9 @@
     "w-bp01-022": 7,
     "w-bp01-016": 6,
     "w-bp01-017": 6,
-    "w-bp01-018": 6
+    "w-bp01-018": 6,
+    "w-bp01-100": 6,
+    "w-bp01-099": 7,
+    "elphidran": 6
   }
 }
