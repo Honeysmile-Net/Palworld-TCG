@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T11:38:15.000Z",
+  "version": "2026-12-30T11:48:35.000Z",
   "note": "Palworld binder save file — แก้ไฟล์นี้แล้ว push ขึ้น GitHub ได้เลย ไม่ต้องแตะโค้ดหน้าเว็บ",
   "titles": {
     "cards": 343,
@@ -1245,6 +1245,76 @@
       "w-soul-29",
       "w-td04-001tsr",
       "w-td04-017tsr"
+    ],
+    [
+      "w-bp01-002sp",
+      "w-bp01-023osr",
+      "w-bp01-025osr",
+      "w-bp01-095osr",
+      "w-bp01-049-osr",
+      "w-bp01-001osr",
+      "w-bp01-051osr",
+      "w-bp01-088sr",
+      "w-bp01-080sr",
+      "w-bp01-077sr",
+      "w-bp01-076sr",
+      "w-bp01-055sr"
+    ],
+    [
+      "w-bp01-031sr",
+      "w-bp01-003sr",
+      "w-bp01-019sr",
+      "w-bp01-029sr",
+      "w-bp01-006sr",
+      "w-bp01-030sr",
+      "w-bp01-100sr",
+      "w-bp01-047sr",
+      "w-bp01-063sr",
+      "pengullet-r",
+      "pengullet-r",
+      "chillet-rr"
+    ],
+    [
+      "chillet-rr",
+      "chillet-rr",
+      "w-bp01-029",
+      "w-bp01-029",
+      "w-bp01-029",
+      "w-bp01-029",
+      "relaxaurus",
+      "jorm-r",
+      "jorm-r",
+      "jorm-r",
+      "jorm-r",
+      "w-bp01-030"
+    ],
+    [
+      "w-bp01-030",
+      "w-bp01-046",
+      "w-bp01-046",
+      "rocket",
+      "rocket",
+      "w-bp01-039",
+      "w-bp01-039",
+      "w-bp01-039",
+      "w-bp01-039",
+      "w-bp01-003",
+      "w-bp01-003",
+      "w-bp01-004"
+    ],
+    [
+      "w-bp01-004",
+      "w-bp01-004",
+      "w-bp01-004",
+      "w-bp01-002",
+      "w-bp01-002",
+      "w-bp01-001",
+      "w-bp01-001",
+      "w-bp01-005",
+      "w-bp01-005",
+      "w-bp01-023",
+      "w-bp01-023",
+      "w-bp01-023"
     ]
   ],
   "savedDecksAt": {
