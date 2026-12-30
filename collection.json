@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-30T11:51:16.000Z",
+  "version": "2026-12-30T11:51:33.000Z",
   "note": "Palworld binder save file — แก้ไฟล์นี้แล้ว push ขึ้น GitHub ได้เลย ไม่ต้องแตะโค้ดหน้าเว็บ",
   "titles": {
     "cards": 343,
@@ -872,14 +872,14 @@
       "w-bp02-034sr",
       "w-bp01-005",
       "w-epr-003",
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      "w-bp01-020",
+      "w-bp01-020",
+      "w-bp01-020",
+      "w-bp01-020",
+      "w-bp01-015",
+      "w-bp01-015",
+      "w-bp01-015",
+      "w-bp01-015",
       null
     ],
     [
