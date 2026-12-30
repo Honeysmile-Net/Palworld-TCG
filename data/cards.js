@@ -884,6 +884,23 @@ const WISH_ROWS = [
   ["EPR-018", "Lamball", "My First Pal", 2, "gold", "PR", "Pal/Colorless", "", "png", "", "Special PR Card Pack Vol.1 · Masters League"],
   ["EPR-019", "Chikipi", "My First Pal", 2, "gold", "PR", "Pal/Colorless", "", "png", "", "Special PR Card Pack Vol.1 · Masters League"],
   ["EPR-020", "Cattiva", "My First Pal", 2, "gold", "PR", "Pal/Colorless", "", "png", "", "Masters League · ลายเต็มใบมีตราประทับ (รางวัล 7-2)"],
+  // ── PR Card Pack Vol.3 (Shop Tournament Feb – Apr 2027) + ลาย S (แชมป์ / Extra Prize) · แสดงในแท็บ BP03
+  ["EPR-043", "Foxparks", "A Toasty Hug", 4, "red", "PR", "Pal/Red", "", "png", "", "PR Card Pack Vol.3 · รางวัลเข้าร่วม Shop Tournament ก.พ. – เม.ย. 2027"],
+  ["EPR-043S", "Foxparks", "A Toasty Hug", 4, "gold", "PR", "Pal/Red", "", "png", "", "รางวัลแชมป์ / Extra Prize · Shop Tournament ก.พ. 2027 · ลาย S (รูปเต็มใบ)"],
+  ["EPR-044", "Primitive Furnace", "Structure", 2, "red", "PR", "Structure/Red", "", "png", "", "PR Card Pack Vol.3 · รางวัลเข้าร่วม Shop Tournament ก.พ. – เม.ย. 2027"],
+  ["EPR-045", "Flamethrower", "Gear", 8, "red", "PR", "Gear/Red", "", "png", "", "PR Card Pack Vol.3 · รางวัลเข้าร่วม Shop Tournament ก.พ. – เม.ย. 2027"],
+  ["EPR-046", "Broncherry Aqua", "The Shape of Love", 5, "blue", "PR", "Pal/Blue", "LUCKY", "png", "", "PR Card Pack Vol.3 · รางวัลเข้าร่วม Shop Tournament ก.พ. – เม.ย. 2027"],
+  ["EPR-046S", "Broncherry Aqua", "The Shape of Love", 5, "gold", "PR", "Pal/Blue", "LUCKY", "png", "", "รางวัลแชมป์ / Extra Prize · Shop Tournament มี.ค. 2027 · ลาย S (รูปเต็มใบ)"],
+  ["EPR-047", "Aurora Guide", "Event", 2, "blue", "PR", "Event/Blue", "", "png", "", "PR Card Pack Vol.3 · รางวัลเข้าร่วม Shop Tournament ก.พ. – เม.ย. 2027"],
+  ["EPR-047S", "Aurora Guide", "Event", 2, "gold", "PR", "Event/Blue", "", "png", "", "รางวัลแชมป์ / Extra Prize · Shop Tournament เม.ย. 2027 · ลาย S (รูปเต็มใบ)"],
+  ["EPR-048", "Beegarde", "Knight of the Flower Garden", 3, "green", "PR", "Pal/Green", "", "png", "", "PR Card Pack Vol.3 · รางวัลเข้าร่วม Shop Tournament ก.พ. – เม.ย. 2027"],
+  ["EPR-048S", "Beegarde", "Knight of the Flower Garden", 3, "gold", "PR", "Pal/Green", "", "png", "", "รางวัลแชมป์ / Extra Prize · Shop Tournament มี.ค. 2027 · ลาย S (รูปเต็มใบ)"],
+  ["EPR-049", "Mill", "Structure", 2, "green", "PR", "Structure/Green", "", "png", "", "PR Card Pack Vol.3 · รางวัลเข้าร่วม Shop Tournament ก.พ. – เม.ย. 2027"],
+  ["EPR-050", "Menasting", "Darkness-Dwelling Scorpion", 5, "purple", "PR", "Pal/Purple", "LUCKY", "png", "", "PR Card Pack Vol.3 · รางวัลเข้าร่วม Shop Tournament ก.พ. – เม.ย. 2027"],
+  ["EPR-050S", "Menasting", "Darkness-Dwelling Scorpion", 5, "gold", "PR", "Pal/Purple", "LUCKY", "png", "", "รางวัลแชมป์ / Extra Prize · Shop Tournament เม.ย. 2027 · ลาย S (รูปเต็มใบ)"],
+  ["EPR-051", "Black Marketeer", "Event", 5, "purple", "PR", "Event/Purple", "", "png", "", "PR Card Pack Vol.3 · รางวัลเข้าร่วม Shop Tournament ก.พ. – เม.ย. 2027"],
+  ["EPR-051S", "Black Marketeer", "Event", 5, "gold", "PR", "Event/Purple", "", "png", "", "รางวัลแชมป์ / Extra Prize · Shop Tournament ก.พ. 2027 · ลาย S (รูปเต็มใบ)"],
+  ['SOUL-34','Soul','ESOUL-051 · PR Card Pack Vol.3',0,'purple','SOUL','Soul','','','','PR Card Pack Vol.3 · รางวัลเข้าร่วม Shop Tournament ก.พ. – เม.ย. 2027 · ออกยากกว่าใบอื่น',{ code:'ESOUL-051', file:'Soul ESOUL-051' }],
 ];
 const WISH = {};
 const C_CODES = {}; Object.keys(C).forEach(k => { if (C[k].code) C_CODES[C[k].code.toUpperCase()] = 1; });
@@ -1014,7 +1031,7 @@ const TAB_OF = card => {
   // ทุกประเภท (Pal / Event / Gear / Structure) รวมในแท็บของสีตัวเอง
   const color = parts[1] || (card.tone === 'gray' ? 'Colorless' : (card.tone || ''));
   const c = card.code || '';
-  return (/^(E?BP03|TD03|TD04)/i.test(c) ? 'BP03-' : /^(BP02|SS01|EPR-02[1-9])/i.test(c) ? 'BP02-' : '') + String(color).toUpperCase();
+  return (/^(E?BP03|TD03|TD04|EPR-04[3-9]|EPR-05[01])/i.test(c) ? 'BP03-' : /^(BP02|SS01|EPR-02[1-9])/i.test(c) ? 'BP02-' : '') + String(color).toUpperCase();
 };
 
 
