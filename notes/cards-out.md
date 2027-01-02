@@ -31,3 +31,6 @@
 
 ### นอกแฟ้ม (24 ใบ)
 Eikthyrdeer BP02-099 ×4 · Reindrix TD01-016 ×4 · Galeclaw TD03-022 ×4 · Flamethrower BP02-019 ×4 · Pal Sphere BP01-047 U ×3 · Handgun TD03-009 TD ×2 · Quivern SS01-005 R ×1 · Arsox BP02-009 ×1 · Musket BP02-020 ×1
+
+### ขายไปแล้ว (ไม่ใช่การ์ดในเด็ค)
+- 2 ม.ค. 2027: Rocket Launcher R (w-bp02-018) ×1 จาก Album 2 หน้า 28 ช่อง 3 · ตัดออกจาก stock แล้ว (14→13) ช่อง 2 เป็นใบในเด็ค ยังต้องใส่กลับ
